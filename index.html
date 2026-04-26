@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Portofolio - Ghaida</title>
+
+<!-- ICON -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    margin: 0;
+
+    background: linear-gradient(135deg,#210F00,#3E120A,#7A0F1F,#A12042,#C15B7F);
+    background-size: 300% 300%;
+    animation: bg 10s ease infinite;
+}
+
+@keyframes bg {
+    0%{background-position:0%}
+    50%{background-position:100%}
+    100%{background-position:0%}
+}
+
+/* texture */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url("https://www.transparenttextures.com/patterns/noise.png");
+    opacity:0.08;
+    pointer-events:none;
+}
+
+/* HEADER */
+.profile-header{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.profile-card{
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:25px;
+    width:320px;
+    margin:auto;
+    box-shadow:0 15px 35px rgba(0,0,0,0.35);
+}
+
+.profile-img img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #C15B7F;
+}
+
+.badge span{
+    display:inline-block;
+    background:#f2f2f2;
+    padding:6px 10px;
+    border-radius:10px;
+    margin:4px;
+    font-size:12px;
+}
+
+/* CONTAINER PINTEREST GRID */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+
+    column-count:2;
+    column-gap:20px;
+}
+
+/* TITLE */
+.section-title{
+    color:white;
+    margin:30px 0 10px;
+    border-left:5px solid #9a3b5c;
+    padding-left:10px;
+    column-span: all;
+    
+    -webkit-text-stroke: 1px #5b1225;
+    text-shadow: 0 0 6px rgba(0, 0, 0, 0.4);
+
+}
+
+/* CARD ITEM */
+.card-item{
+    display:inline-block;
+    width:100%;
+    margin-bottom:15px;
+
+    background:rgba(255,255,255,0.92);
+    backdrop-filter:blur(10px);
+
+    padding:18px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+    transition:0.3s ease;
+
+    break-inside: avoid;
+
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+}
+
+.card-item:hover{
+    transform:translateY(-6px) scale(1.01);
+}
+
+.card-item i{
+    color:#A12042;
+    font-size:20px;
+    min-width:25px;
+}
+
+/* SKILL GRID */
+.skills-grid{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:12px;
+}
+
+.card-item{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.sub-text{
+    display:block;
+    font-size:12px;
+    color:#601c2a;
+    margin-top:5px;
+    line-height:1.4;
+}
+
+/* CONTACT */
+.contact-grid{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:10px;
+}
+
+.contact-btn{
+    padding:12px;
+    text-align:center;
+
+    border-radius:12px;
+    background:rgba(255,255,255,0.95);
+
+    text-decoration:none;
+    color:#A12042;
+    border:2px solid #A12042;
+
+    transition:0.3s;
+}
+
+.contact-btn:hover{
+    background:#A12042;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .container{
+        column-count:1;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="profile-header">
+    <div class="profile-card">
+        <div class="profile-img">
+            <img src="fotokamu.jpg">
+        </div>
+
+        <h2>Ghaida Hurin Rahmatika</h2>
+        <p>Mahasiswi Sistem Informasi • 515241007</p>
+
+        <div class="badge">
+            <span>📅 06 Mei, 2006</span>
+            <span>📍 Rangkasbitung, Lebak</span>
+            <span>🏛️ FTI UNILAM</span>
+            <span>🎓 Angkatan 2024</span>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+<h1 class="section-title">ABOUT ME</h1>
+<div class="card-item">
+    <i class="fas fa-user"></i>
+    <span>Saya merupakan mahasiswi Sistem Informasi yang sedang mempelajari dasar-dasar pemrograman, analisis sistem, dan manajemen data, serta mengembangkan kemampuan dalam penggunaan Microsoft Word, Excel, dan PowerPoint. Saya memiliki ketertarikan pada desain UI/UX dan pengembangan aplikasi, khususnya dalam menciptakan tampilan yang nyaman digunakan dan menarik secara visual. Saya terus berusaha mengembangkan kemampuan dan belajar hal baru di bidang teknologi informasi.</span>
+</div>
+
+<div class="card-item">
+    <i class="fas fa-code"></i>
+    <span>Mempelajari pemrograman web (HTML, CSS, PHP)</span>
+</div>
+
+<div class="card-item">
+    <i class="fas fa-laptop-code"></i>
+    <span>Mempelajari kompetensi pengolahan data dan analisis statistik</span>
+</div>
+
+<h1 class="section-title">PENDIDIKAN</h1>
+<div class="card-item">
+    <i class="fas fa-university"></i>
+    <div>
+        <strong>Universitas La Tansa Mashiro</strong><br>
+        S1 Sistem Informasi (2024 - Sekarang)
+    </div>
+</div>
+
+<h1 class="section-title">PROGRAMMING LANGUAGES & TOOLS yang Dilatih</h1>
+<div class="skills-grid">
+    <div class="card-item"><i class="fab fa-html5"></i> HTML & CSS</div>
+    <div class="card-item"><i class="fab fa-php"></i> PHP</div>
+    <div class="card-item"><i class="fas fa-database"></i> SQL</div>
+    <div class="card-item"><i class="fas fa-palette"></i> Canva</div>
+    <div class="card-item"><i class="fas fa-chart-bar"></i> SPSS</div>
+    <div class="card-item"><i class="fas fa-file-word"></i> Microsoft Word</div>
+    <div class="card-item"><i class="fas fa-file-excel"></i> Microsoft Excel</div>
+    <div class="card-item"><i class="fas fa-file-powerpoint"></i> Microsoft PowerPoint</div>
+</div>
+
+<h1 class="section-title">TASK/PROJECT</h1>
+<div class="card-item"><i class="fas fa-seedling"></i> 2024 • Project Algoritma Pemrograman dalam Perancangan Sistem Toko Bucket Bunga
+    <span class="sub-text">Studi kasus pembuatan sistem sederhana menggunakan konsep algoritma dan flowchart.</span></div>
+<div class="card-item"><i class="fas fa-tshirt"></i> 2025 • Analisis, Perancangan & Permodelan Bisnis Aplikasi Laundry
+    <span class="sub-text">Menganalisis kebutuhan sistem, pemodelan bisnis (BPMN/UML), perancangan database, desain UI/UX, pengembangan aplikasi mobile, integrasi backend, serta dokumentasi dan presentasi proyek.</span></div>
+<div class="card-item"><i class="fas fa-chart-line"></i> 2025 • Digital Readiness Assessment Fakultas Agama Islam (FAI) UNILAM
+    <span class="sub-text">Mempelajari pengumpulan data, analisis tingkat kesiapan digital, pengolahan statistik sederhana, serta penyajian hasil assessment.</span></div>
+<div class="card-item"><i class="fas fa-pencil-ruler"></i> 2026 • Penerapan UI/UX dan Sistem Transaksi pada Aplikasi Kotak Amal Masjid Digital
+    <span class="sub-text">Mempelajari desain UI/UX, implementasi sistem transaksi digital, integrasi front-end, serta pengembangan aplikasi mobile (menggunakan canva).</span></div>
+<div class="card-item"><i class="fas fa-globe"></i> 2026 • Website Portofolio Personal
+    <span class="sub-text">Membuat portofolio untuk Github.</span></div>
+
+<h1 class="section-title">CONNECT WITH ME</h1>
+<div class="contact-grid">
+    <a href="https://wa.me/6287745500295?text=Halo" target="_blank" class="contact-btn"><i class="fab fa-whatsapp"></i> 087745500295</a>
+    <a href="mailto:ghaidahrn@gmail.com" target="_blank" class="contact-btn"><i class="fas fa-envelope"></i> ghaidahrn@gmail.com</a>
+    <a href="https://instagram.com/ghaida.hrn_06" target="_blank" class="contact-btn"><i class="fab fa-instagram"></i> ghaida.hrn_06</a>
+    <a href="https://linkedin.com/in/Ghaida-Hurin-Rahmatika" target="_blank" class="contact-btn"><i class="fab fa-linkedin"></i> Ghaida-Hurin-Rahmatika</a>
+    </a>
+</div>
+
+</div>
+
+<footer>
+© 2026 Ghaidahrn • Portofolio
+</footer>
+
+</body>
+</html>
